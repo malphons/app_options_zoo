@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "base_url_pattern": "https://{github_user}.github.io/{repo_name}",
+  "github_user": "malphons",
+  "spokes": [
+    {
+      "id": "put-call-parity",
+      "repo_name": "options-zoo-put-call-parity",
+      "task": "pricing",
+      "subcategory": "foundations",
+      "label": "No-Arbitrage Foundations",
+      "enabled": true
+    },
+    {
+      "id": "black-scholes",
+      "repo_name": "options-zoo-black-scholes",
+      "task": "pricing",
+      "subcategory": "analytical",
+      "label": "Analytical Pricing",
+      "enabled": true
+    },
+    {
+      "id": "greeks",
+      "repo_name": "options-zoo-greeks",
+      "task": "risk",
+      "subcategory": "hedging",
+      "label": "Greeks & Hedging",
+      "enabled": true
+    },
+    {
+      "id": "binomial-tree",
+      "repo_name": "options-zoo-binomial-tree",
+      "task": "pricing",
+      "subcategory": "numerical",
+      "label": "Lattice Methods",
+      "enabled": true
+    },
+    {
+      "id": "monte-carlo",
+      "repo_name": "options-zoo-monte-carlo",
+      "task": "pricing",
+      "subcategory": "numerical",
+      "label": "Simulation Methods",
+      "enabled": true
+    },
+    {
+      "id": "implied-vol",
+      "repo_name": "options-zoo-implied-vol",
+      "task": "volatility",
+      "subcategory": "surface",
+      "label": "Implied Volatility",
+      "enabled": true
+    },
+    {
+      "id": "local-vol",
+      "repo_name": "options-zoo-local-vol",
+      "task": "volatility",
+      "subcategory": "surface",
+      "label": "Local Volatility",
+      "enabled": true
+    },
+    {
+      "id": "heston",
+      "repo_name": "options-zoo-heston",
+      "task": "volatility",
+      "subcategory": "stochastic",
+      "label": "Stochastic Volatility",
+      "enabled": true
+    },
+    {
+      "id": "jump-diffusion",
+      "repo_name": "options-zoo-jump-diffusion",
+      "task": "volatility",
+      "subcategory": "stochastic",
+      "label": "Jump Models",
+      "enabled": true
+    },
+    {
+      "id": "strategy-lab",
+      "repo_name": "options-zoo-strategy-lab",
+      "task": "risk",
+      "subcategory": "trading",
+      "label": "Strategy Construction",
+      "enabled": true
+    }
+  ]
+}
